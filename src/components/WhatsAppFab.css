@@ -1,0 +1,27 @@
+.whatsapp-fab {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--surface);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 24px rgba(6, 71, 34, 0.32);
+  z-index: 200;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.whatsapp-fab:hover {
+  transform: scale(1.06);
+  background: var(--primary);
+  box-shadow: 0 10px 28px rgba(6, 71, 34, 0.42);
+}
+
+.whatsapp-fab svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  fill: currentColor;
+}

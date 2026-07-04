@@ -1,0 +1,120 @@
+:root {
+  --text: #243528;
+  --text-h: #07170d;
+  --text-muted: #5d6559;
+  --bg: #f5eddc;
+  --surface: #fff8e9;
+  --surface-strong: #f0e4c8;
+  --border: #d7c684;
+  --primary: #064722;
+  --primary-dark: #012c16;
+  --primary-soft: #e6f0d5;
+  --primary-bg: rgba(6, 71, 34, 0.1);
+  --accent: #769a24;
+  --gold: #d9c36f;
+  --danger: #b42318;
+  --shadow: 0 12px 32px rgba(1, 44, 22, 0.12);
+
+  --sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --heading: 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  font: 16px/1.55 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  font-weight: 800;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: clamp(1.75rem, 4vw, 2.4rem);
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+a {
+  color: var(--primary-dark);
+}
+
+.page-intro {
+  color: var(--text-muted);
+  max-width: 42rem;
+  margin-bottom: 1.25rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.15rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--surface);
+  box-shadow: 0 8px 20px rgba(1, 44, 22, 0.22);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--primary-dark);
+}
+
+.btn-secondary {
+  background: var(--surface);
+  color: var(--primary-dark);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--primary-bg);
+}
+
+.btn-text {
+  background: transparent;
+  color: var(--danger);
+  padding: 0.35rem 0.5rem;
+}
+
+.layout {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
